@@ -1,0 +1,25 @@
+coarse_topic,category_key,Description
+Writing,Edit or Critique Provided Text,Improving or modifying text provided by the user.
+Writing,Argument or Summary Generation,Creating arguments or summaries on topics not provided in detail by the user.
+Writing,Personal Writing or Communication,"Assisting with personal messages, emails, or social media posts."
+Writing,Write Fiction,"Crafting poems, stories, or fictional content."
+Writing,Translation,Translating text from one language to another.
+Practical Guidance,How‑to Advice,Providing step-by-step instructions or guidance on how to perform tasks or learn new skills.
+Practical Guidance,Creative Ideation,Generating ideas or suggestions for creative projects or activities.
+Practical Guidance,Tutoring or Teaching,"Explaining concepts, teaching subjects, or helping the user understand educational material."
+Practical Guidance,"Health, Fitness, Beauty, or Self‑Care","Advice or information on physical health, fitness, beauty, or self-care practices."
+Technical Help,Mathematical Calculation,"Solving math problems, performing calculations, or working with numerical data."
+Technical Help,Data Analysis,"Performing statistical analysis, interpreting datasets, or extracting insights from data."
+Technical Help,Computer Programming,"Writing code, debugging, explaining programming concepts, or discussing programming tools/languages."
+Multimedia,Create an Image,Requests to generate or draw new visual content based on the user's description.
+Multimedia,Analyze an Image,"Interpreting or describing user-provided visual content (photos, charts, graphs, illustrations)."
+Multimedia,Generate or Retrieve Other Media,"Creating or finding media other than text or images (audio, video, multimedia files)."
+Seeking Information,Specific Information,"Providing specific information typically found on websites (people, current events, historical facts, etc.)."
+Seeking Information,Purchasable Products,Inquiries about products or services available for purchase.
+Seeking Information,Cooking and Recipes,"Seeking recipes, cooking instructions, or culinary advice."
+Self-Expression,Greetings and Chit‑Chat,Casual conversation or friendly interactions without a specific informational goal.
+Self-Expression,Relationships and Personal Reflection,Personal reflections or advice on relationships and feelings.
+Self-Expression,Games and Role‑Play,"Interactive games, simulations, or imaginative role-playing scenarios."
+Other/Unknown,Asking about the Model,Questions about the AI model’s capabilities or characteristics.
+Other/Unknown,Other,Capability requested doesn’t fit any of the above categories.
+Other/Unknown,Unclear,User intent is not clear from the conversation.
